@@ -1,0 +1,1 @@
+Hello, this content is written using Node.js fs module.
